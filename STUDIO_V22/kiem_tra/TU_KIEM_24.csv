@@ -1,0 +1,25 @@
+﻿STT,Trang phụ lục 08-12,Phiên,Nội dung diễn giải,Cách kiểm,Bằng chứng,Người kiểm,Trạng thái
+1,64,T02,Gập X/Z/Y ≤300/300/500 mm trừ cờ đặt sẵn,Ảnh khung đo trong ba hướng,,,BLOCKED
+2,64,T09,"Mở một chiều ≤500, chiều kia ≤300, cao ≤850 mm",Quét tất cả tư thế và đo thực,,,BLOCKED
+3,64,T02,"Tự duy trì tư thế gập, không nhờ rào",Ảnh đứng tự do,,,BLOCKED
+4,64,T08,"Nếu leo, chỉ xà đỡ, tự giữ khi dừng, không làm hỏng xà",Video sau 5 s và thử tải. Không leo phải ghi rõ cấu hình,,,BLOCKED
+5,64,T03,"Đúng linh kiện, 1 ThingBot, tối đa 4 TT và 5 SG90/MG996R, 1 PS2, phụ kiện đúng luật",BOM và ảnh từng cổng,,,BLOCKED
+6,64,T03,"Nối trực tiếp vào bo, không thêm driver hoặc chuyển đổi điện áp",Sơ đồ và ảnh đấu,,,BLOCKED
+7,64,T03,"Đúng hai 18650 nối tiếp, đế/ngàm giữ, không hàn cell",Ảnh cực và gá pin,,,BLOCKED
+8,64,T03,Cắt nguồn thuận tiện,Thử cắt an toàn,,,BLOCKED
+9,64,T11,"Pin sạc trước trận, không thay khi đang thi",Phiếu pin/giờ kiểm,,,BLOCKED
+10,64,T03,"PS2 hoạt động ổn định, không thiết bị hỗ trợ bị cấm",Thử liên kết nhiều tay và mất sóng,,,BLOCKED
+11,65,T00,Không chi tiết từ các hệ kit thi đấu cấm,Danh mục nguồn gốc,,,BLOCKED
+12,65,T02,"Bo cạnh, bảo vệ góc và cố định dây",Kiểm tay khi tắt điện,,,BLOCKED
+13,65,T09,Không bung hoặc rơi chi tiết khi thi,"Dấu kiểm vít, thử rung",,,BLOCKED
+14,65,T06,Lấy được bóng an toàn lúc tắt máy,Video thao tác,,,BLOCKED
+15,65,T04,Không hư thảm hoặc sân,Ảnh nền sau xoay/phanh,,,BLOCKED
+16,65,T07,"Cờ Việt Nam đúng hình, dài 70–100 mm, tỷ lệ 2:3",Ảnh kèm thước,,,BLOCKED
+17,65,T07,"Cán 120–150 mm, đế vào lỗ Ø45 sâu 45",Thử dưỡng và sân,,,BLOCKED
+18,65,T07,"Cờ đứng vững, nghiêng ≤45°",Đo sau rút,,,BLOCKED
+19,65,T11,Có lá cờ dự phòng,Kiểm đồ mang theo,,,BLOCKED
+20,65,T11,Đã được Robot Inspector kiểm,Kết quả thực do BTC ghi,,,BLOCKED
+21,65,T11,Check-in từng trận trước 10 phút,Giờ và người phụ trách,,,BLOCKED
+22,65,T11,"Không mang bóng sẵn, gắn đúng cờ","Ảnh xuất phát, chạm rào theo P01",,,BLOCKED
+23,65,T11,Có số đội và dấu liên minh đúng quy định,Ảnh theo hướng dẫn BTC,,,BLOCKED
+24,65,T11,"Tối đa 4 học sinh, phân vai lái và Human Player",Danh sách từng trận,,,BLOCKED

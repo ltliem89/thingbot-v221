@@ -1,0 +1,8 @@
+{
+  "name": "Remix ThingBot HG-1 · P17-D Workbench",
+  "description": "Bảng kiểm định kỹ thuật độc lập, trình xem 3D P17-D/Coupon P17-E từ STEP thật, mô phỏng lỗi W08 và tính toán truyền động GT2 W04/W05 cho đội Thanh Hoả (FANROC Robotics THCS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,46 @@
+﻿ID,Hạng mục W09,Lắp W09 gốc,Dự phòng W09,Lắp giỏ cũ,Dự phòng giỏ cũ,Nhãn W09 chỉ tham khảo,Phiên chính,Quyết định cần kiểm trước khi chốt,Mã thật và số đo,ID chi tiết CAD,SL lắp đã kiểm,Bằng chứng,Trạng thái vật lý
+01,Mạch ThingBot MEO (Core + Shield),1,0,1,0,FAIL,T03,"Đối chiếu đúng phiên bản Core + Shield, cổng cụ thể, chiều rút và khoảng tản nhiệt. Chừa 90×90×45.",,,,,BLOCKED
+02,Bộ tay cầm PS2 không dây + đầu thu,1,1,1,1,BLOCKED,T03,"Xác nhận chân và chiều, kiểm mất sóng khi đầu thu còn xuất giá trị cũ. Chừa 60×45×25.",,,,,BLOCKED
+03,Pin Li-ion 18650,2,2,2,2,PASS-SỐ,T03,"Hai cell nối tiếp. Xác minh cùng mã, định mức và điện áp thấp hợp lệ. Chỉ tính 2 cell trên xe.",,,,,BLOCKED
+04,Đế/hộp pin 18650 thương mại,2 đế đơn,0,2,0,FAIL,T02,"Hai đế thương mại giữ cơ khí, bao mỗi đế 24×75×28. Kiểm tiếp điểm và cách điện.",,,,,BLOCKED
+05,Công tắc nguồn bập bênh,1,1,1,1,BLOCKED,T03,"Đo kích thước lỗ gá và đầu cực. Xác minh dòng DC lúc chuyển mạch, vị trí cắt khẩn dễ chạm.",,,,,BLOCKED
+06,Dây điện silicone AWG,1 bộ,0,1,0,BLOCKED,T03,"Chọn tiết diện sau đo dòng, chiều dài và sụt áp. Không coi 1 bộ là đủ.",,,,,BLOCKED
+07,Dây nối dài servo 3 pin,5,1,5,2,BLOCKED,T03,Năm tuyến S1–S5. Chốt chiều dài ở tư thế xa nhất và chiều cắm. Tách số dự phòng.,,,,,BLOCKED
+08,Cáp/đầu nối motor JST PH 2.0,4,1,4,0,BLOCKED,T03,"Bốn kênh motor. Chỉ dùng JST PH 2,0 khi kiểm đúng họ, pitch, cực và dòng.",,,,,BLOCKED
+09,Máng nhựa đi dây,in U theo TK,0,1,0,FAIL,T02,"Đo thông thủy 15×15 tối thiểu, R30, chừa rút ≥20. Vẽ đường liên tục và kiểm bóng.",,,,,BLOCKED
+10,Đế dán/tai luồn dây rút,16,4,1,0,FAIL,T02,"Tái đếm theo tuyến, khoảng 80–100 mm và giữ thêm tại góc. Kiểm khi rung.",,,,,BLOCKED
+11,Dây rút nhựa PA66,20,10,1,0,BLOCKED,T02,"Đo khe luồn, cạnh cắt và khả năng tháo, khóa dây không vào đai hoặc cánh.",,,,,BLOCKED
+12,Động cơ TT vàng 1:120,4,1,4,1,FAIL,T04,"TT vàng 1:120, 4 trên xe. Đo từng đầu trục, tốc độ, dòng và mô-men ở tải làm việc của M1–M4.",,,,,BLOCKED
+13,Bánh xe vàng Ø65 mm,2,1,2,1,BLOCKED,T04,"Hai bánh vàng Ø65. Đo rộng thực, chu vi khi đầy, lỗ double-D, đảo mặt và chặn.",,,,,BLOCKED
+14,Servo MG996R 180°,3,1,3,1,FAIL,T03,"Ba MG996R vị trí S1/S4/S5. Xác minh spline, hành trình hữu ích, dòng khởi động và bao 60×30×55.",,,,,BLOCKED
+15,Servo SG90 180°,2,1,2,1,BLOCKED,T03,Hai SG90 vị trí S2/S3. Loại MG90S và quay liên tục. Bao 38×20×42.,,,,,BLOCKED
+16,Bánh xe xoay 360° đa năng mini — Đồ Sáng Tạo,2,1,2,1,FAIL,T04,"Đúng caster mini Đồ Sáng Tạo cao 35 đế 37×32. Đo trail, pitch, bao quay, cân và thử lún.",,,,,BLOCKED
+17,Vòng bi mini 625ZZ,20*,4,20,4,FAIL,T02,Đếm lại từng gối 625ZZ 5×16×5. Đối chiếu với vị trí dùng bạc POM. Không dùng 20* làm số chốt.,,,,,BLOCKED
+18,Trục thép Ø5 và Ø4 mm,theo sổ cắt,20%,1,0,FAIL,T02,"Chốt sổ trục và từng đầu vai, khe lắp, rãnh, độ võng và khóa. Kiểm khoảng trống DRSH–WP2.",,,,,BLOCKED
+19,Dây đai GT2 bản 6 mm,190+512+106,1 mỗi cỡ,2,1,FAIL,T05,"Đai kín GT2 6 mm. Dự toán cấu hình đang xét 190×1, 512×2, 200×1, 106×1, S4 và M4 theo tâm đã chốt. Không lấy dây theo mét thay đai vòng.",,,,,BLOCKED
+20,Puly GT2 đai 6 mm lỗ 5 mm,"48×1,36×2,20×3,25×1","20×1,36×1",6,2,BLOCKED,T05,"Nếu giữ 2 đai cánh, đủ nhánh jack, S1, S4 và M4 chính thì cần 48T×1, 36T×4, 20T×6, 25T×1, 30T×1, 80T×1. Tái đếm theo ID, chưa gồm cơ cấu đảo chiều. Không mua theo số gộp.",,,,,BLOCKED
+21,Puly căng đai GT2 trơn có vòng bi,0,0,4,0,BLOCKED,T05,Tạm 0. Chỉ thêm idler nếu rãnh chỉnh không đủ và chứng minh ảnh hưởng tới ôm đai.,,,,,BLOCKED
+22,"Bánh răng module 0,6 20T/28T",0,0,2,0,FAIL,T05,"Loại m0,6 cùng mặt phẳng ổ 625. Chỉ chốt phương án đảo chiều sau thử lực và hướng.",,,,,BLOCKED
+23,Vít + đai ốc M3,theo mối,20%,1,0,BLOCKED,T02,"Đếm từng khớp. Chốt ren M3/M4 theo tai thực, dài chồng kẹp, đầu vít và lối siết.",,,,,BLOCKED
+24,Insert nhiệt ren M3,20,10,50,0,BLOCKED,T02,"Đo đúng insert và in bậc lỗ. Đếm lại theo boss, thử kéo và xoay 10 lần.",,,,,BLOCKED
+25,Vòng khóa trục Ø5,10,2,10,2,BLOCKED,T02,"Chọn chặn dọc trục, đo bề dày, vít hãm, khoảng tháo và hồi rơ.",,,,,BLOCKED
+26,Phe gài chữ E M5,10,2,20,0,BLOCKED,T02,"Xác nhận mã phe theo rãnh thực, không suy kích thước chỉ từ ký hiệu M5.",,,,,BLOCKED
+27,Chốt clevis + chốt chẻ/chữ R,6,2,10,0,BLOCKED,T08,"Đối chiếu chốt Ø4/5 và chốt cột Ø6 riêng, bề dày tai, chống tuột và chịu cắt.",,,,,BLOCKED
+28,Spacer/trụ M3,bộ 6–40,0,20,0,BLOCKED,T02,"Đo từng chồng gá, chiều dài và ren. Kiểm cấn cổng khi có cáp.",,,,,BLOCKED
+29,"Cáp inox Ø1,5–2 mm",2 m,1 m,1,0,BLOCKED,T08,"Xác nhận cấu trúc, đường kính, tải cho phép và bán kính uốn. Tính chiều dài theo hành trình, kể đầu neo.",,,,,BLOCKED
+30,Cốt nhôm khóa cáp/ferrule,10,4,20,0,BLOCKED,T08,"Đúng cáp và khuôn ép, kiểm tải mối neo độc lập, dừng nếu thiếu thông số.",,,,,BLOCKED
+31,Lò xo nén inox,bộ lò xo,0,10,0,BLOCKED,T08,"Đo lực theo hành trình, chỉ dùng cho hồi/gài an toàn, không tích năng phóng xe.",,,,,BLOCKED
+32,Ống Bowden PTFE ID2/OD4,1 m,0,1,0,BLOCKED,T08,"Đo cáp, ID/OD thật, khe hở, ma sát uốn và hành trình còn lại tại chốt.",,,,,BLOCKED
+33,"Nhựa in PETG 1,75 mm",1 kg PETG,0,2,0,BLOCKED,T09,"PETG cùng lô và hướng lớp. Dự toán theo slicer gồm support và mẫu thử, tách khỏi khối lượng xe.",,,,,BLOCKED
+34,"Nhựa in PLA 1,75 mm",0,0,1,0,BLOCKED,T09,Tạm 0. Không thay vật liệu thử chịu lực bằng PLA để suy kết quả PETG.,,,,,BLOCKED
+35,Tấm mica/acrylic 2–3 mm,1 tấm A3,0,2,0,BLOCKED,T02,"Chỉ tính khi có chi tiết thực và bản trải, thử nứt tại mép lỗ.",,,,,BLOCKED
+36,Tấm nhôm 1–3 mm,1 tấm,0,1,0,BLOCKED,T08,"Đo dày, bề rộng tai, bán kính uốn và tải ép mặt. Xử lý cạnh sắc.",,,,,BLOCKED
+37,Ống nhôm,vuông 15+12,0,3,0,FAIL,T08,Tách ống vuông 15/12 lồng cột và thanh tròn làm cán. Không thay hai tiết diện cho nhau.,,,,,BLOCKED
+38,Tấm POM,1 tấm,0,1,0,BLOCKED,T02,"Chọn phôi bạc/đệm POM, kiểm khe, áp suất, tốc độ và mòn sau thử.",,,,,BLOCKED
+39,Tấm EVA,2/3/5 mỗi 1,0,3,0,BLOCKED,T05,Thử đệm 2/3/5 mm và đo lực. Tách EVA vật liệu đệm khỏi thảm thi.,,,,,BLOCKED
+40,Bóng bàn Ø40 mm,16 (8+8),4,20,5,PASS-SỐ,T06,"Chuẩn bị 2 màu. Đo D min/max, khối lượng, độ nảy. Không cộng cả lô vào khối lượng rỗng.",,,,,BLOCKED
+41,Vải phi bóng làm cờ,"1,5 m",0,1,0,PASS-SỐ,T07,"Lá 90×60 là mẫu thử. Kiểm tỷ lệ 2:3, màu, hướng sao, mép, khối lượng và cờ dự phòng.",,,,,BLOCKED
+42,Ống co nhiệt,bộ nhiều Ø,0,1,0,BLOCKED,T03,"Đo trước và sau co, bảo vệ mối điện, kiểm đầu cắm di động.",,,,,BLOCKED
+43,Đầu nối Dupont/servo rời,bộ,0,1,0,BLOCKED,T03,"Chỉ chọn sau kiểm pitch, chân, chiều, dòng và cơ cấu giữ thực.",,,,,BLOCKED
+44,Dây đai Velcro/strap pin,2,1,4,1,BLOCKED,T02,"Mỗi đế pin một strap và ngàm. Thử rung, va chạm nhẹ và cách điện.",,,,,BLOCKED
+45,Con lăn foam/xốp Ø60,1,1 foam,1,1,PASS-SỐ,T05,"Đo OD60, dài 156, lõi, trục và độ lún. Bảo đảm hai gối không lấn cơ cấu đảo chiều.",,,,,BLOCKED

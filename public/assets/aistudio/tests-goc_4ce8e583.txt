@@ -1,0 +1,25 @@
+PASS  T00: model.json SHA256 matches CHI_MUC.md baseline
+PASS  T00: model.json validates 345 unique IDs, 207 provisional, 2394.03 g, 290x454x296
+PASS  T01-A1: S=205, increments 20/20/10/5 => 318 common, fault 313, yellow 308, red 0
+PASS  T01-A2: R1+R2+R3+flag same mountain = 70; R1 floor = 45; R1 other mountain = 50
+PASS  T01-A3: orange on line (+5), green in fire (-3), orange on decor (-3), green on decor (0) => S=-1, score=0
+PASS  T01-A4 & A5: climb rules (earth/water/illegal/floor touch) + S=0 stays 0
+PASS  T01-A6, A7, A8: tray/damaged excluded, dup IDs caught, violations logged, 2 yellow -> red
+PASS  T02: caster keepout Ø56 fails at X=124 (304 mm), passes at X=116 (288 mm); E07a wall=0.30 FAIL
+PASS  T03: deadband hysteresis never flips sign at ±0.07
+PASS  T03: 599/600 steps at 0.5 ms (299.5/300 ms) arms properly & ramps M1=M2=0.02
+PASS  T03: creep clamps <=0.15 immediately & packet timeout >150 ms cuts M1=M2=0 STOP_LATCH
+PASS  T04: differential drive numbers match C_LAI_THU.md
+PASS  T05: all 8 GT2 branches match C_LAI_THU.md within 0.01 mm & paddle continuity passes
+PASS  T06: FIFO hopper accepts 8 unique, rejects 9th; S3/S1 torque & backlash match D_XA_CO.md
+PASS  T07: flag arm reach shortfall >=114.54 mm, S4 torque ~0.297 Nm, parallelogram stays 0 deg
+PASS  T08: winch ratios, ratchet slip, mast overlap, eccentric moment, Water-FAIL lock
+PASS  T09: V22-CANDIDATE builds cleanly without mutating partial-16 & flags real CENV<->A01 overlap
+PASS  T10-T11: P90 uses ceil(0.9n) and keeps DNF as +Infinity
+PASS  P0-01: wheel arches X=±122 (bbox 279/290 mm), ZERO TT/battery/mast/M4 overlap, usable upper decks
+PASS  P0-02: Method A concentric R66 bed, open lug slot (n∈[11..22]), narrow hood gap >=2 mm, zero path jumps
+PASS  P1: SPACE AUDIT covers 4 categories, Helix rejected vs Pure-U selected, zero swept collision & S3 clear
+PASS  P1/P2: S1 4-target physics audit flags cam/R1 exit speed & ALL 12 mandatory ball tests have 0 FAIL
+PASS  P1-UNIFORM: matched 15T:35T (1.122x), concentric R46 zero-pinch, lateral offsets X=0..±50, real rolling & conservation
+
+ALL 23 V22 ENGINEERING TESTS PASSED (PASS-SỐ only; real hardware = BLOCKED).
